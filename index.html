@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#59f20d",
+                        "background-light": "#f6f8f5",
+                        "background-dark": "#162210",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px", 
+                        "lg": "0px", 
+                        "xl": "0px", 
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'neo': '8px 8px 0px 0px #000000',
+                        'neo-hover': '12px 12px 0px 0px #000000',
+                        'neo-sm': '4px 4px 0px 0px #000000',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-image: radial-gradient(#2f4922 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .marquee {
+            display: flex;
+            overflow: hidden;
+            user-select: none;
+            gap: 2rem;
+        }
+        .marquee-content {
+            flex-shrink: 0;
+            display: flex;
+            justify-content: space-around;
+            min-width: 100%;
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-full max-w-4xl px-4">
+<div class="bg-background-dark/90 backdrop-blur-md border-4 border-black shadow-neo-sm px-6 py-3 flex items-center justify-between rounded-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">landscape</span>
+<span class="font-black tracking-tighter text-xl uppercase">Gemilang</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-bold uppercase text-sm">
+<a class="hover:text-primary transition-colors" href="#">Adventures</a>
+<a class="hover:text-primary transition-colors" href="#">Batu Guide</a>
+<a class="hover:text-primary transition-colors" href="#">Gallery</a>
+<a class="hover:text-primary transition-colors" href="#">About</a>
+</div>
+<button class="bg-primary text-background-dark px-6 py-2 border-2 border-black font-black uppercase text-sm rounded-full shadow-neo-sm hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                Contact
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-4 md:px-10 lg:px-20 max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="w-full lg:w-3/5 bg-primary border-[6px] border-black p-8 md:p-12 shadow-neo relative overflow-hidden">
+<div class="absolute top-4 right-4 text-black opacity-20 rotate-12">
+<span class="material-symbols-outlined text-[120px]">explore</span>
+</div>
+<div class="relative z-10">
+<div class="inline-block bg-black text-primary px-4 py-1 font-bold mb-6 text-sm">
+                        OUTBOUND SPECIALIST
+                    </div>
+<h1 class="text-black text-5xl md:text-7xl lg:text-8xl font-black leading-none tracking-tighter mb-8">
+                        ADVENTURE <br/>AWAITS <br/>✦ BATU
+                    </h1>
+<p class="text-black text-lg md:text-xl font-medium max-w-md leading-relaxed mb-10">
+                        Experience the boldest outbound adventures in Malang with Gemilang Katun. High energy, neo-brutalist vibes, and unforgettable memories.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-black text-white px-10 py-5 text-xl font-black uppercase border-4 border-black hover:bg-white hover:text-black transition-colors shadow-neo-sm">
+                            Explore Now
+                        </button>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-2/5 flex flex-col items-center justify-center gap-8">
+<div class="relative w-full aspect-square border-[6px] border-black bg-slate-200 shadow-neo overflow-hidden rotate-3">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Outdoor adventure group hiking in Batu mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt5i7nIqcBvTlo2xiNNlv3LEFYxNdcuEhsvj9iVcJptQdS9rtVzeatplo6PjOSU5JlIZ9QUnNebECERuNc6-ve20pEPeWOPKD1hYFA6mOcE8so5y_pq9IikC_5zfdY7mB8ym5OwDdlx-QVdhCdHp95yIQlan3LTWijs56uqC0aUeMRJRvHn4GT7QvzAzB5GfGBqf3vc5o4A-1accGm3boCBfkaxKkm_p9eJndNKhsz9Zgy3Ni1QZojQuNPgnycEagbSS-jYXAU8hc"/>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute inset-0 bg-primary rounded-full animate-pulse blur-xl opacity-50"></div>
+<button class="relative w-40 h-40 bg-white border-[6px] border-black rounded-full shadow-neo flex flex-col items-center justify-center group-hover:rotate-12 transition-transform duration-300">
+<span class="material-symbols-outlined text-black text-5xl mb-1">arrow_outward</span>
+<span class="text-black font-black text-sm uppercase text-center leading-none">Go to<br/>Blog</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<div class="bg-black py-6 border-y-[6px] border-primary overflow-hidden">
+<div class="marquee font-black text-4xl md:text-6xl text-primary uppercase italic">
+<div class="marquee-content">
+<span>Stay Wild</span>
+<span>✦</span>
+<span>Stay Bold</span>
+<span>✦</span>
+<span>Batu Adventures</span>
+<span>✦</span>
+<span>Stay Wild</span>
+<span>✦</span>
+<span>Stay Bold</span>
+<span>✦</span>
+</div>
+<div class="marquee-content">
+<span>Stay Wild</span>
+<span>✦</span>
+<span>Stay Bold</span>
+<span>✦</span>
+<span>Batu Adventures</span>
+<span>✦</span>
+<span>Stay Wild</span>
+<span>✦</span>
+<span>Stay Bold</span>
+<span>✦</span>
+</div>
+</div>
+</div>
+<section class="py-20 px-4 md:px-10 lg:px-20 max-w-7xl mx-auto">
+<div class="flex items-end justify-between mb-12">
+<h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter">
+                Featured <br/><span class="text-primary italic">Stories</span>
+</h2>
+<div class="hidden md:block h-1 w-1/3 bg-black dark:bg-primary mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-background-light dark:bg-background-dark border-4 border-black p-6 shadow-neo hover:-translate-y-2 transition-transform">
+<div class="aspect-video mb-6 border-2 border-black overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Group of people cheering during rafting activity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHRf6kAHfUUdwxuMNAAdHWXmVcml2U7eZ8ryHixnt3keUP0-vo3ViinB6PvUxD-uQctM3915h05GvDdD_3Y33zhY5_l9sQ4c3WolGNvLq1SMuDGPTABLg2Lk2ChRGrPCKGgIlAN69vzTUC_oCiWHGOJXJ5kzlr3KB53Od5TB29IvEgFQCFRbzQmhBh9SG6-HlnYdIfltJpDnF5lb5r8mplrTABDgm9e7uqiG5j2w0uS8Uylta7RXdw-Dtn3oKQLEkFgEFt4U8jwfA"/>
+</div>
+<div class="flex gap-2 mb-4">
+<span class="bg-primary text-black text-xs font-bold px-2 py-1 uppercase border border-black">Activity</span>
+<span class="text-slate-500 text-xs font-bold py-1 uppercase italic">Oct 24, 2023</span>
+</div>
+<h3 class="text-2xl font-black uppercase mb-4 leading-tight">Conquering the Rapids: Rafting in Batu</h3>
+<p class="text-sm font-medium mb-6 line-clamp-3">Discover the ultimate adrenaline rush as we take you through the winding rivers and breathtaking waterfalls of East Java's highlands.</p>
+<a class="inline-flex items-center gap-2 font-black uppercase text-sm group" href="#">
+                    Read More 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_flat</span>
+</a>
+</div>
+<div class="bg-primary border-4 border-black p-6 shadow-neo hover:-translate-y-2 transition-transform">
+<div class="aspect-video mb-6 border-2 border-black overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Lush green mountains in East Java Indonesia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAfKW4b554tGQjk8uvr6KLjpN5jRs7S1kv9P6O0hD1OdpNFI-T8qa6xH7KIMxYZRqLfbBdQu3Dxivo4hEMLoyrLbAOB9p7z5UL1BNo9khwo0pL8nhruIQ9EzmOW9p44-IPk8jHPCYH3AGV-ck5WD7GC8dY9G9zdfsInz5xLqIcy-LDP0rlacrQTo5pZj-wIR6gatijZSXBdWJsJdDEXHBd4jVaSz1vQaAkKG8D9U0kSfgd3HC6i_Ey3PamRWQpWh50g7WeVeCNtNw"/>
+</div>
+<div class="flex gap-2 mb-4">
+<span class="bg-black text-white text-xs font-bold px-2 py-1 uppercase border border-black">Guide</span>
+<span class="text-black/60 text-xs font-bold py-1 uppercase italic">Sep 12, 2023</span>
+</div>
+<h3 class="text-2xl text-black font-black uppercase mb-4 leading-tight">Top 5 Hidden Gems in Malang Highlands</h3>
+<p class="text-sm text-black font-medium mb-6 line-clamp-3">Beyond the tourist traps, there are secret spots waiting to be explored. We've mapped out the best secret views for your next trip.</p>
+<a class="inline-flex items-center gap-2 font-black uppercase text-sm group text-black" href="#">
+                    Explore Guide
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_flat</span>
+</a>
+</div>
+<div class="bg-background-light dark:bg-background-dark border-4 border-black p-6 shadow-neo hover:-translate-y-2 transition-transform">
+<div class="aspect-video mb-6 border-2 border-black overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Outdoor camping setup with campfire at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9IQkjrrAP226_TOHBf9HUNjWmqCtk81UfgoK0hmMVwI93cRiYlGOwxm2TAl61vD7rAEAwv_K2g1_ssEnUt-aqK5msN0ArUvuxdJkBJJrR5y88CQWHYjviWmLi4Eacg9U0lt8ALf-Z0aWwLLmGmU8o7MuEdcggia9nkKj6VyILpFo1aH3qInf60yLOE15OKwy-Uuj8KwXk4j8lrnu6WwF8Fyz4HOIHWaGsxc1eBnM1-Im1oE2hhbZK1vOt15TML07R7PO70mFQZfo"/>
+</div>
+<div class="flex gap-2 mb-4">
+<span class="bg-primary text-black text-xs font-bold px-2 py-1 uppercase border border-black">Lifestyle</span>
+<span class="text-slate-500 text-xs font-bold py-1 uppercase italic">Aug 05, 2023</span>
+</div>
+<h3 class="text-2xl font-black uppercase mb-4 leading-tight">Mastering the Art of Corporate Teambuilding</h3>
+<p class="text-sm font-medium mb-6 line-clamp-3">How we transform work dynamics through high-impact outdoor challenges designed for modern teams.</p>
+<a class="inline-flex items-center gap-2 font-black uppercase text-sm group" href="#">
+                    Check it out
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_flat</span>
+</a>
+</div>
+</div>
+</section>
+<footer class="bg-black text-white pt-20 pb-10 px-4 md:px-10 border-t-[10px] border-primary">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-12">
+<div class="max-w-sm">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">landscape</span>
+<span class="font-black tracking-tighter text-2xl uppercase">Gemilang Katun</span>
+</div>
+<p class="text-slate-400 font-medium leading-relaxed mb-8">
+                    The premier outbound experience in Batu, Malang. We craft memories that last a lifetime through bold adventures and high-energy teambuilding.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-primary text-black border-2 border-white flex items-center justify-center hover:translate-x-1 hover:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 bg-primary text-black border-2 border-white flex items-center justify-center hover:translate-x-1 hover:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 bg-primary text-black border-2 border-white flex items-center justify-center hover:translate-x-1 hover:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div>
+<h4 class="text-primary font-black uppercase mb-6">Quick Links</h4>
+<ul class="flex flex-col gap-4 font-bold text-sm uppercase">
+<li><a class="hover:text-primary transition-colors" href="#">Programs</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Locations</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Testimonials</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-black uppercase mb-6">Location</h4>
+<ul class="flex flex-col gap-4 font-bold text-sm uppercase">
+<li class="text-slate-400 normal-case">Jl. Indragiri No. 6,<br/>Batu, Malang<br/>East Java, Indonesia</li>
+<li><a class="hover:text-primary transition-colors" data-location="Batu, Malang" href="#">View Map</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-10 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-xs font-bold uppercase">© 2024 Gemilang Katun Outbound. Stay Wild.</p>
+<div class="flex gap-8 text-xs font-bold uppercase text-slate-500">
+<a class="hover:text-white" href="#">Privacy</a>
+<a class="hover:text-white" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

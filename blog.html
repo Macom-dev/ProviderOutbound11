@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Mono&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "lilac": "#dcd1ff",
+                        "mint": "#d1fadf",
+                        "peach": "#ffe4bc",
+                        "sky": "#bae6fd",
+                        "neon-lime": "#ccff00"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["Instrument Serif", "serif"],
+                        "mono": ["Space Mono", "monospace"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .bento-border { border: 2px solid #000; }
+        .tilt-card { transform: rotate(-1deg); }
+        .marquee {
+            display: flex;
+            overflow: hidden;
+            user-select: none;
+            gap: 2rem;
+        }
+        .marquee-content {
+            flex-shrink: 0;
+            display: flex;
+            justify-content: space-around;
+            min-width: 100%;
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="flex items-center justify-between border-b-2 border-black px-6 py-4 bg-white sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-1 rounded-lg">
+<span class="material-symbols-outlined text-white text-2xl">mountain_flag</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tighter uppercase italic">Gemilang Katun</h1>
+</div>
+<nav class="hidden md:flex items-center gap-6 font-bold text-sm uppercase tracking-wider">
+<a class="hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Nature</a>
+<a class="hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Team Building</a>
+<a class="hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Fun</a>
+<a class="hover:underline decoration-primary decoration-2 underline-offset-4" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex bg-slate-100 bento-border rounded-full px-4 py-1 items-center gap-2">
+<span class="material-symbols-outlined text-slate-500 text-lg">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-medium w-32" placeholder="Search trends..." type="text"/>
+</div>
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-full border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                BOOK NOW
+            </button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-12 w-full">
+<!-- Featured Post Section -->
+<div class="relative mb-20 flex justify-center">
+<div class="tilt-card bg-white bento-border p-6 rounded-xl max-w-4xl w-full shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] relative z-10">
+<div class="absolute -top-6 -left-6 bg-neon-lime bento-border w-24 h-24 flex items-center justify-center text-center p-2 transform rotate-12 z-20" style="clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);">
+<span class="font-black text-xs leading-none uppercase">New<br/>Post</span>
+</div>
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<div class="w-full aspect-square bg-slate-200 rounded-lg bento-border overflow-hidden bg-cover bg-center" data-alt="Aerial view of lush green forest in Batu Malang" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCW7eg5sZ-unljm_ugiBoyfrroTRN5-ricA3c1hy6hASJVMCb_wtbC_w-R07W2po7oeSpiTdZI8SYKMR6cYWHZcpY9_tWgMoqcR6Czx5c2YOEMl5limNCBRP0sMkncZWmoupO15VpcDliWcffk71DqWFU7IRrltctjsoMeIeaNc7wK1Xi_yqRKWk7dmm0QPRAhTIrYCs2OgDMEwtNHf9KdsWevdwdUaclBp3PPhay-xm9KunhAo2tlNLCdQD-VOPlPst0FjC52prXQ')"></div>
+<div class="space-y-4">
+<span class="font-mono text-xs font-bold uppercase tracking-widest bg-peach px-2 py-1 bento-border">Featured Adventure</span>
+<h2 class="font-serif text-5xl leading-tight">Nature's Playground: Why Batu is the Ultimate Outbound Destination</h2>
+<p class="font-mono text-sm text-slate-600">Exploring the lush landscapes of Malang for your next corporate retreat. Why settled for boring offices when you have mountains?</p>
+<button class="bg-white bento-border px-6 py-2 font-bold hover:bg-slate-50 transition-colors flex items-center gap-2">
+                            READ ARTICLE <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Decorative background blob -->
+<div class="absolute inset-0 flex items-center justify-center -z-0 opacity-20">
+<div class="w-[600px] h-[400px] bg-primary rounded-full blur-[100px]"></div>
+</div>
+</div>
+<!-- Marquee Divider -->
+<div class="w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] bg-black py-4 mb-16 overflow-hidden transform -rotate-1">
+<div class="marquee font-black text-2xl text-white tracking-tighter">
+<div class="marquee-content uppercase">
+<span>Team Building ✦ Nature ✦ Fun ✦ Team Building ✦ Nature ✦ Fun ✦</span>
+<span>Team Building ✦ Nature ✦ Fun ✦ Team Building ✦ Nature ✦ Fun ✦</span>
+</div>
+<div class="marquee-content uppercase">
+<span>Team Building ✦ Nature ✦ Fun ✦ Team Building ✦ Nature ✦ Fun ✦</span>
+<span>Team Building ✦ Nature ✦ Fun ✦ Team Building ✦ Nature ✦ Fun ✦</span>
+</div>
+</div>
+</div>
+<!-- Staggered Bento Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+<!-- Card 1 (Tall) -->
+<div class="bg-lilac bento-border p-5 rounded-xl flex flex-col gap-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] self-start mt-8">
+<div class="w-full h-64 bg-slate-200 rounded-lg bento-border overflow-hidden bg-cover bg-center" data-alt="Group of people laughing during ice breaking games" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxHePgnAGww25ND2FA11q6-5-8wkDMPgRcKFoYcRiF6t6IUmyNdYDfpmoa-yle5Khk0hfDqk2ykyKi9z7Za2HoCHL6-jf2aJbIp2iu0r1UcsDs2WD00vlfMhd-C5zkGVwpYfwxvNGPEZ1DHVSwlsWahPrrUlHBLNNMT_b0aFl4ziTxjy7jaB_J01-dDlSCyNF06F4U0onIhHYAGJkTusAffgwTfdfH8W0pX2baw39XW99exw17aTvVY2LxfalVNQnUjObUrTNOu_c')"></div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl leading-none">Ice Breaking Games That Don't Suck</h3>
+<p class="font-mono text-xs leading-relaxed text-slate-700">Gen Z approved activities for your team that won't make everyone cringe.</p>
+</div>
+<span class="material-symbols-outlined self-end text-3xl">celebration</span>
+</div>
+<!-- Card 2 (Medium) -->
+<div class="bg-mint bento-border p-5 rounded-xl flex flex-col gap-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] self-start">
+<div class="w-full h-48 bg-slate-200 rounded-lg bento-border overflow-hidden bg-cover bg-center" data-alt="Modern hiking gear spread on a wooden table" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYM2jVh-s1hLMIcIaqBN1GqK3mzEbw3fng7t8bSPEukOzMirTo45T8vx7_mxH0HzAq7MehZO_pzYx55MsvLZK8DpuTvcDgG5kkQNpFmdsRso4o57WdWn53JWtSWXYmdmALPysjQnGjBCrjLFZ0rDXTFa1MadTzn2g-Dt3mUdKoBmb1AQzzlI8wCNisjHwhwUsY8oB717DBoqehRMUTxqqlN93pRJ3eGhLP1MCL5FSff-JRvnsz5damvbQTwnNLosI8WrTxqIoiLcg')"></div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl leading-none">Batu Packing List</h3>
+<p class="font-mono text-xs leading-relaxed text-slate-700">Stay warm and stylish in the mountains with our curation.</p>
+</div>
+<span class="material-symbols-outlined self-end text-3xl">backpack</span>
+</div>
+<!-- Card 3 (Tall) -->
+<div class="bg-sky bento-border p-5 rounded-xl flex flex-col gap-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] self-start mt-12">
+<div class="w-full h-72 bg-slate-200 rounded-lg bento-border overflow-hidden bg-cover bg-center" data-alt="Camping tent under a starry night sky" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACW2UIv2bet4IXYsT55XEObNoBGzd82dbpFRgLky4MkM7Mw4VeeA5J7nZkCnt6DPT0FygALNoVwBIZW4Wdn9xzsfaV6k5xx68DL-QEy9KnxY7-aY8j3nLBsaDz_c8ciCx6RJkw4vU5ILPcogJyjc0843rJa7jv-yZbyVt23Cvcka0sNBQREtpaAGoXrVu0gxYYArqYZ_ChmqYMRGol9kaG484_D612l4CgyP9iLJka7RFtaP1rvy-P5rEStGiAohZdnxfzexZfrEA')"></div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl leading-none">Top 5 Camping Hidden Gems</h3>
+<p class="font-mono text-xs leading-relaxed text-slate-700">Where to pitch your tent this weekend away from the crowds.</p>
+</div>
+<span class="material-symbols-outlined self-end text-3xl">visibility</span>
+</div>
+<!-- Card 4 (Medium) -->
+<div class="bg-peach bento-border p-5 rounded-xl flex flex-col gap-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] self-start mt-4">
+<div class="w-full h-52 bg-slate-200 rounded-lg bento-border overflow-hidden bg-cover bg-center" data-alt="Green leaves and sustainable outdoor equipment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrlHP-y_fTTe_AMAPF_FFTpJwyOZl03ttfiObdwFxI9USQtkP0lxfj2pZnILyLXpAL4tRtMrf5G_x4kVcg9l9taYELi-g3SrUa91IE9OA-x19KOEwpEF5t1arnaT1QxC9dJsoQmI93zwPLeqlatOKY8wrdTb_P4UqIauXf9uwO1WmFwIChwnxixSL8ROHnabIYNk_8SaVYXfLFLasrKLOTnspfleqOiQNWpWCYw1B_F_OHPBy547BWxuvEOqVNwvV4q9UWQ9_O6CQ')"></div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl leading-none">Sustainable Outbound Tips</h3>
+<p class="font-mono text-xs leading-relaxed text-slate-700">Leave no trace while having the best time of your life.</p>
+</div>
+<span class="material-symbols-outlined self-end text-3xl">eco</span>
+</div>
+</div>
+<!-- Newsletter Section -->
+<div class="mt-32 bg-white bento-border p-12 rounded-xl text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full -mr-16 -mt-16"></div>
+<div class="absolute bottom-0 left-0 w-24 h-24 bg-neon-lime/20 rounded-full -ml-12 -mb-12"></div>
+<h2 class="font-serif text-6xl mb-4 relative z-10">Join the Inner Circle</h2>
+<p class="font-mono text-slate-500 max-w-lg mx-auto mb-10 relative z-10">Get the latest outbound trends and tips delivered to your inbox before everyone else.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto relative z-10">
+<input class="flex-grow bento-border rounded-full px-6 py-4 font-mono text-sm focus:ring-primary focus:border-primary" placeholder="yourname@email.com" type="email"/>
+<button class="bg-primary text-white font-black px-8 py-4 rounded-full bento-border shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 transition-all" type="submit">
+                    SUBSCRIBE
+                </button>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-black text-white py-12 px-6 mt-20">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">mountain_flag</span>
+<h1 class="text-2xl font-extrabold tracking-tighter uppercase italic">Gemilang Katun</h1>
+</div>
+<div class="flex gap-8 font-mono text-sm uppercase tracking-widest text-slate-400">
+<a class="hover:text-white transition-colors" href="#">Instagram</a>
+<a class="hover:text-white transition-colors" href="#">TikTok</a>
+<a class="hover:text-white transition-colors" href="#">YouTube</a>
+</div>
+<p class="font-mono text-[10px] text-slate-500 uppercase">© 2024 Gemilang Katun Outbound. All Rights Reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>
